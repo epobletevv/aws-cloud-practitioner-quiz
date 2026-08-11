@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Simulador AWS Certified Cloud Practitioner</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">AWS</span>
+        <div>
+          <h1>Simulador Cloud Practitioner</h1>
+          <p>Practica para la certificación CLF-C02</p>
+        </div>
+      </div>
+      <nav class="tabs">
+        <button class="tab-btn active" data-view="setup">Nuevo test</button>
+        <button class="tab-btn" data-view="history">Historial</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="view-setup" class="view active">
+      <div class="card">
+        <h2>Configura tu simulacro</h2>
+
+        <div class="mode-toggle">
+          <button type="button" class="mode-btn active" id="mode-practice-btn" data-mode="practice">
+            Práctica libre
+          </button>
+          <button type="button" class="mode-btn" id="mode-exam-btn" data-mode="exam">
+            Simulacro de examen
+          </button>
+        </div>
+
+        <div id="practice-fields">
+          <p class="muted">Elige un dominio del examen y cuántas preguntas quieres practicar.</p>
+
+          <div class="field">
+            <label for="category">Dominio</label>
+            <select id="category"></select>
+          </div>
+
+          <div class="field">
+            <label for="count">Número de preguntas</label>
+            <select id="count">
+              <option value="10">10 preguntas</option>
+              <option value="20" selected>20 preguntas</option>
+              <option value="40">40 preguntas</option>
+              <option value="all">Todas las disponibles</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="exam-fields" class="exam-info-box" style="display:none;">
+          <p><strong>Simulacro de examen completo</strong></p>
+          <p class="muted" id="exam-fields-desc">
+            65 preguntas ponderadas según el peso real de cada dominio del examen CLF-C02,
+            con temporizador de 90 minutos y puntaje escalado (100-1000, aprobado ≥ 700).
+          </p>
+        </div>
+
+        <button id="start-btn" class="btn btn-primary">Comenzar test</button>
+
+        <div id="domain-info" class="domain-info"></div>
+      </div>
+    </section>
+
+    <section id="view-quiz" class="view">
+      <div class="card">
+        <div class="quiz-header">
+          <div id="timer-box" class="timer-box" style="display:none;">
+            ⏱ Tiempo restante: <span id="timer-label">90:00</span>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+            <span id="progress-label" class="muted"></span>
+          </div>
+        </div>
+        <div id="quiz-questions"></div>
+        <div class="quiz-actions">
+          <button id="submit-btn" class="btn btn-primary">Calificar test</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-results" class="view">
+      <div class="card">
+        <h2>Resultado</h2>
+        <div id="score-summary" class="score-summary"></div>
+        <div id="exam-score-summary" class="exam-score-summary" style="display:none;"></div>
+        <div id="results-list"></div>
+        <div class="quiz-actions">
+          <button id="retry-btn" class="btn btn-secondary">Nuevo test</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-history" class="view">
+      <div class="card">
+        <h2>Historial de intentos</h2>
+        <p class="muted">Guardado localmente en este navegador.</p>
+        <div id="history-list"></div>
+        <button id="clear-history-btn" class="btn btn-ghost">Borrar historial</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Contenido de práctica no oficial, inspirado en los dominios del examen AWS Certified Cloud Practitioner (CLF-C02).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1367 @@
+[
+  {
+    "id": "cc-01",
+    "category": "cloud-concepts",
+    "question": "¿Cuál de las siguientes es una ventaja del cómputo en la nube según AWS?",
+    "options": [
+      "Necesitas adivinar la capacidad de infraestructura con meses de anticipación",
+      "Cambias gastos de capital (CapEx) por gastos variables (OpEx)",
+      "Debes comprar servidores físicos antes de lanzar una aplicación",
+      "El mantenimiento de los centros de datos es responsabilidad total del cliente"
+    ],
+    "correctIndex": 1,
+    "explanation": "Una de las 6 ventajas de la nube es cambiar gastos de capital por gastos variables: pagas solo por el cómputo que consumes, en lugar de invertir por adelantado en centros de datos."
+  },
+  {
+    "id": "cc-02",
+    "category": "cloud-concepts",
+    "question": "¿Qué pilar del AWS Well-Architected Framework se enfoca en la capacidad de un sistema para recuperarse de fallas y satisfacer la demanda?",
+    "options": [
+      "Excelencia operacional",
+      "Fiabilidad (Reliability)",
+      "Optimización de costos",
+      "Seguridad"
+    ],
+    "correctIndex": 1,
+    "explanation": "El pilar de Fiabilidad cubre la capacidad de un sistema de recuperarse de interrupciones, escalar dinámicamente y mitigar fallas."
+  },
+  {
+    "id": "cc-03",
+    "category": "cloud-concepts",
+    "question": "Una empresa quiere expandir su aplicación a otra parte del mundo con la menor latencia posible para sus usuarios. ¿Qué concepto de la infraestructura global de AWS debería usar?",
+    "options": [
+      "Desplegar en otra Región de AWS cercana a los usuarios",
+      "Aumentar el tamaño de la instancia EC2",
+      "Usar más zonas de disponibilidad dentro de la misma región",
+      "Migrar a un tipo de almacenamiento distinto"
+    ],
+    "correctIndex": 0,
+    "explanation": "Las Regiones de AWS son ubicaciones geográficas separadas; desplegar en una región más cercana a los usuarios reduce la latencia."
+  },
+  {
+    "id": "cc-04",
+    "category": "cloud-concepts",
+    "question": "¿Qué es una Zona de Disponibilidad (Availability Zone) en AWS?",
+    "options": [
+      "Un único centro de datos sin redundancia",
+      "Una o más instalaciones de centro de datos discretas con energía, redes y conectividad redundantes dentro de una región",
+      "Un punto de presencia de CloudFront",
+      "Una cuenta de AWS separada"
+    ],
+    "correctIndex": 1,
+    "explanation": "Una AZ consta de uno o más centros de datos, con energía y redes redundantes, aislados de fallas en otras AZ pero interconectados con baja latencia."
+  },
+  {
+    "id": "cc-05",
+    "category": "cloud-concepts",
+    "question": "¿Cuál de estos es un ejemplo de escalado elástico en AWS?",
+    "options": [
+      "Comprar un servidor físico adicional cada seis meses",
+      "Usar Auto Scaling para agregar o quitar instancias EC2 según la demanda",
+      "Firmar un contrato anual con un proveedor de hosting",
+      "Aumentar manualmente el tamaño de un disco duro físico"
+    ],
+    "correctIndex": 1,
+    "explanation": "Auto Scaling ajusta automáticamente la cantidad de instancias EC2 en función de la demanda real, lo cual es un ejemplo clásico de elasticidad."
+  },
+  {
+    "id": "cc-06",
+    "category": "cloud-concepts",
+    "question": "¿Qué modelo de despliegue en la nube combina infraestructura on-premises con recursos en AWS?",
+    "options": [
+      "Nube pública",
+      "Nube híbrida",
+      "Nube privada",
+      "Multi-región"
+    ],
+    "correctIndex": 1,
+    "explanation": "La nube híbrida combina recursos on-premises (o de un centro de datos privado) con servicios en la nube pública, conectados por ejemplo mediante AWS Direct Connect o VPN."
+  },
+  {
+    "id": "cc-07",
+    "category": "cloud-concepts",
+    "question": "¿Cuál de las siguientes NO es una de las seis ventajas del cómputo en la nube promovidas por AWS?",
+    "options": [
+      "Dejar de gastar en centros de datos y enfocarse en proyectos que diferencien tu negocio",
+      "Aumentar la velocidad y la agilidad",
+      "Eliminar por completo la necesidad de seguridad",
+      "Ir globalmente en minutos"
+    ],
+    "correctIndex": 2,
+    "explanation": "La seguridad nunca se elimina; sigue existiendo bajo el Modelo de Responsabilidad Compartida. Las seis ventajas incluyen trade CapEx por OpEx, economías de escala, dejar de adivinar capacidad, mayor velocidad y agilidad, dejar de gastar en mantener centros de datos, y alcance global en minutos."
+  },
+  {
+    "id": "cc-08",
+    "category": "cloud-concepts",
+    "question": "¿Qué herramienta de AWS ayuda a evaluar una carga de trabajo frente a las mejores prácticas de los pilares del Well-Architected Framework?",
+    "options": [
+      "AWS Trusted Advisor únicamente",
+      "AWS Well-Architected Tool",
+      "Amazon Inspector",
+      "AWS Config"
+    ],
+    "correctIndex": 1,
+    "explanation": "El AWS Well-Architected Tool permite revisar cargas de trabajo comparándolas contra las mejores prácticas de los pilares del framework y genera un plan de mejora."
+  },
+  {
+    "id": "cc-09",
+    "category": "cloud-concepts",
+    "question": "¿Cuál es el propósito principal del AWS Cloud Adoption Framework (AWS CAF)?",
+    "options": [
+      "Definir los precios de los servicios de AWS",
+      "Ayudar a las organizaciones a desarrollar un plan eficiente y efectivo para su migración a la nube",
+      "Configurar reglas de firewall en una VPC",
+      "Monitorear métricas de rendimiento de EC2"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS CAF organiza la orientación en perspectivas (negocio, personas, gobierno, plataforma, seguridad, operaciones) para guiar la adopción de la nube en una organización."
+  },
+  {
+    "id": "cc-10",
+    "category": "cloud-concepts",
+    "question": "Una empresa quiere migrar una aplicación reemplazándola por completo con un producto SaaS equivalente. ¿A qué estrategia de migración (de las '6 R') corresponde esto?",
+    "options": [
+      "Rehost",
+      "Replatform",
+      "Repurchase",
+      "Retain"
+    ],
+    "correctIndex": 2,
+    "explanation": "Repurchase implica reemplazar la aplicación existente por un producto diferente, típicamente moviéndose a un modelo SaaS."
+  },
+  {
+    "id": "cc-11",
+    "category": "cloud-concepts",
+    "question": "¿Qué pilar del Well-Architected Framework se enfoca específicamente en maximizar el valor del negocio mientras se minimizan los costos?",
+    "options": [
+      "Eficiencia de rendimiento",
+      "Optimización de costos",
+      "Sostenibilidad",
+      "Excelencia operacional"
+    ],
+    "correctIndex": 1,
+    "explanation": "El pilar de Optimización de Costos se centra en evitar gastos innecesarios y en obtener el máximo valor de negocio a partir de la inversión en la nube."
+  },
+  {
+    "id": "cc-12",
+    "category": "cloud-concepts",
+    "question": "¿Cuál de las siguientes describe mejor la 'agilidad' como beneficio de la nube?",
+    "options": [
+      "La capacidad de aprovisionar recursos rápidamente y experimentar sin comprometer capital físico",
+      "La cantidad de zonas de disponibilidad en una región",
+      "El costo total de propiedad de un data center",
+      "El número de cuentas de AWS que una empresa puede crear"
+    ],
+    "correctIndex": 0,
+    "explanation": "La agilidad se refiere a la facilidad y rapidez con la que se pueden aprovisionar o liberar recursos, permitiendo experimentar rápido y a bajo riesgo."
+  },
+  {
+    "id": "cc-13",
+    "category": "cloud-concepts",
+    "question": "¿Qué pilar del sexto pilar (agregado en 2021) del AWS Well-Architected Framework aborda el impacto ambiental de las cargas de trabajo en la nube?",
+    "options": [
+      "Seguridad",
+      "Sostenibilidad",
+      "Fiabilidad",
+      "Eficiencia de rendimiento"
+    ],
+    "correctIndex": 1,
+    "explanation": "El pilar de Sostenibilidad se centra en minimizar el impacto ambiental de las cargas de trabajo en la nube, por ejemplo maximizando la utilización de recursos."
+  },
+  {
+    "id": "cc-14",
+    "category": "cloud-concepts",
+    "question": "¿Cuál es un ejemplo de un servicio de AWS 'sin servidor' (serverless)?",
+    "options": [
+      "Amazon EC2",
+      "AWS Lambda",
+      "Amazon RDS en una instancia dedicada",
+      "AWS Direct Connect"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS Lambda ejecuta código en respuesta a eventos sin necesidad de aprovisionar ni administrar servidores, un ejemplo clásico de serverless."
+  },
+  {
+    "id": "cc-15",
+    "category": "cloud-concepts",
+    "question": "¿Qué significa 'economías de escala' en el contexto de AWS?",
+    "options": [
+      "Cuantos más clientes usan AWS, más caro se vuelve el servicio para todos",
+      "AWS agrega el uso de cientos de miles de clientes para lograr mayores economías de escala, lo que se traduce en precios más bajos",
+      "Cada cliente negocia su propio precio de centro de datos",
+      "Solo aplica a clientes empresariales grandes"
+    ],
+    "correctIndex": 1,
+    "explanation": "Al agregar el uso de muchos clientes, AWS logra economías de escala que le permiten reducir costos operativos y trasladar esos ahorros mediante reducciones de precio."
+  },
+  {
+    "id": "sec-01",
+    "category": "security",
+    "question": "Según el Modelo de Responsabilidad Compartida de AWS, ¿de quién es la responsabilidad de parchear el sistema operativo invitado en una instancia EC2?",
+    "options": [
+      "Exclusivamente de AWS",
+      "Del cliente",
+      "Es responsabilidad compartida al 50/50 sin importar el servicio",
+      "No es responsabilidad de nadie, se hace automáticamente"
+    ],
+    "correctIndex": 1,
+    "explanation": "En EC2 (modelo 'infraestructura como servicio'), el cliente es responsable de la seguridad 'dentro' de la nube: SO invitado, parches, configuración de firewall y gestión de identidades. AWS es responsable de la seguridad 'de' la nube (hardware, infraestructura global)."
+  },
+  {
+    "id": "sec-02",
+    "category": "security",
+    "question": "¿Cuál es la mejor práctica de seguridad respecto al usuario raíz (root) de una cuenta de AWS?",
+    "options": [
+      "Usarlo a diario para todas las tareas administrativas",
+      "Compartir sus credenciales con todo el equipo de desarrollo",
+      "Habilitar MFA y usarlo solo para tareas que específicamente lo requieran, creando usuarios/roles de IAM para el trabajo diario",
+      "Eliminar la necesidad de contraseña"
+    ],
+    "correctIndex": 2,
+    "explanation": "AWS recomienda proteger el usuario raíz con MFA, no usarlo para tareas cotidianas y crear usuarios de IAM con privilegios mínimos para las operaciones diarias."
+  },
+  {
+    "id": "sec-03",
+    "category": "security",
+    "question": "¿Qué servicio de AWS permite gestionar de forma centralizada el acceso a los servicios y recursos de AWS mediante usuarios, grupos, roles y políticas?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS Identity and Access Management (IAM)",
+      "AWS Shield",
+      "Amazon Macie"
+    ],
+    "correctIndex": 1,
+    "explanation": "IAM permite crear y administrar usuarios, grupos, roles y sus permisos para controlar el acceso a los recursos de AWS."
+  },
+  {
+    "id": "sec-04",
+    "category": "security",
+    "question": "¿Cuál es la diferencia principal entre un Grupo de Seguridad (Security Group) y una Network ACL en una VPC?",
+    "options": [
+      "Los Security Groups son con estado (stateful) y operan a nivel de instancia; las Network ACLs son sin estado (stateless) y operan a nivel de subred",
+      "Las Network ACLs solo permiten tráfico entrante, nunca saliente",
+      "Los Security Groups no pueden denegar tráfico, solo permitirlo, mientras que las NACLs solo pueden permitir",
+      "No hay ninguna diferencia funcional entre ambos"
+    ],
+    "correctIndex": 2,
+    "explanation": "Los Security Groups son con estado y solo permiten reglas de 'allow' (a nivel de instancia). Las NACLs son sin estado, actúan a nivel de subred y permiten tanto reglas de 'allow' como de 'deny'."
+  },
+  {
+    "id": "sec-05",
+    "category": "security",
+    "question": "¿Qué servicio de AWS está diseñado específicamente para proteger aplicaciones web contra exploits comunes como inyección SQL y cross-site scripting (XSS)?",
+    "options": [
+      "AWS WAF (Web Application Firewall)",
+      "Amazon VPC",
+      "AWS Direct Connect",
+      "AWS Storage Gateway"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS WAF permite crear reglas para filtrar tráfico web malicioso, protegiendo contra ataques comunes como inyección SQL y XSS."
+  },
+  {
+    "id": "sec-06",
+    "category": "security",
+    "question": "¿Qué servicio de AWS proporciona protección administrada contra ataques de denegación de servicio distribuido (DDoS)?",
+    "options": [
+      "AWS Shield",
+      "Amazon Inspector",
+      "AWS Artifact",
+      "AWS Config"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Shield ofrece protección contra DDoS. Shield Standard está habilitado automáticamente sin costo adicional; Shield Advanced ofrece protección mejorada mediante suscripción."
+  },
+  {
+    "id": "sec-07",
+    "category": "security",
+    "question": "¿Qué es AWS Artifact?",
+    "options": [
+      "Un servicio de cómputo serverless",
+      "Un portal de autoservicio para acceder a informes de cumplimiento y acuerdos de AWS bajo demanda",
+      "Un servicio de detección de amenazas basado en machine learning",
+      "Una herramienta para cifrar datos en reposo"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS Artifact proporciona acceso a informes de cumplimiento de AWS (como SOC, PCI) y permite aceptar acuerdos como el BAA (para HIPAA)."
+  },
+  {
+    "id": "sec-08",
+    "category": "security",
+    "question": "¿Qué servicio detecta de forma inteligente actividad maliciosa o no autorizada analizando registros de VPC Flow Logs, CloudTrail y DNS?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS Trusted Advisor",
+      "Amazon Macie",
+      "AWS Config"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon GuardDuty es un servicio de detección de amenazas que usa machine learning para analizar fuentes de datos como CloudTrail, VPC Flow Logs y registros DNS."
+  },
+  {
+    "id": "sec-09",
+    "category": "security",
+    "question": "¿Qué servicio de AWS usa machine learning para descubrir y proteger datos sensibles (como información de identificación personal) almacenados en Amazon S3?",
+    "options": [
+      "Amazon Macie",
+      "AWS KMS",
+      "Amazon Cognito",
+      "AWS Secrets Manager"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Macie utiliza machine learning para identificar y ayudar a proteger datos sensibles, como PII, almacenados en Amazon S3."
+  },
+  {
+    "id": "sec-10",
+    "category": "security",
+    "question": "¿Cuál es el propósito principal de AWS Key Management Service (KMS)?",
+    "options": [
+      "Administrar usuarios y contraseñas de IAM",
+      "Crear y controlar claves criptográficas usadas para cifrar datos",
+      "Escanear vulnerabilidades en instancias EC2",
+      "Configurar reglas de un balanceador de carga"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS KMS permite crear, administrar y controlar el uso de claves criptográficas usadas para cifrar datos en muchos servicios de AWS."
+  },
+  {
+    "id": "sec-11",
+    "category": "security",
+    "question": "Una empresa necesita conceder a una aplicación que corre en EC2 permisos para leer objetos de un bucket S3, sin almacenar claves de acceso en el código. ¿Qué debería usar?",
+    "options": [
+      "Incrustar el access key y secret key del usuario raíz en el código",
+      "Asignar un rol de IAM a la instancia EC2 con una política que permita leer el bucket",
+      "Deshabilitar la autenticación en S3",
+      "Compartir la contraseña de la consola de AWS con la aplicación"
+    ],
+    "correctIndex": 1,
+    "explanation": "La mejor práctica es usar roles de IAM asociados a la instancia (perfil de instancia), que otorgan credenciales temporales sin necesidad de almacenar claves de acceso a largo plazo."
+  },
+  {
+    "id": "sec-12",
+    "category": "security",
+    "question": "¿Qué servicio permite registrar y auditar todas las llamadas a la API realizadas en una cuenta de AWS, útil para auditoría y cumplimiento?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon CloudWatch",
+      "AWS X-Ray",
+      "Amazon QuickSight"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS CloudTrail registra la actividad de la API (quién hizo qué, cuándo y desde dónde) en la cuenta, esencial para auditoría de seguridad y cumplimiento."
+  },
+  {
+    "id": "sec-13",
+    "category": "security",
+    "question": "¿Cuál de los siguientes describe correctamente el principio de mínimo privilegio en IAM?",
+    "options": [
+      "Otorgar a cada usuario permisos de administrador para evitar bloqueos",
+      "Conceder únicamente los permisos estrictamente necesarios para que un usuario o servicio realice su tarea",
+      "No usar políticas de IAM en absoluto",
+      "Otorgar acceso completo por defecto y restringir después"
+    ],
+    "correctIndex": 1,
+    "explanation": "El principio de mínimo privilegio implica dar solo los permisos necesarios para realizar una tarea específica, reduciendo la superficie de riesgo."
+  },
+  {
+    "id": "sec-14",
+    "category": "security",
+    "question": "¿Qué servicio de AWS ayuda a evaluar la configuración de los recursos de una cuenta contra reglas de cumplimiento y a rastrear cambios de configuración a lo largo del tiempo?",
+    "options": [
+      "AWS Config",
+      "Amazon Detective",
+      "AWS Firewall Manager",
+      "Amazon Cognito"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Config evalúa, audita y registra continuamente las configuraciones de los recursos de AWS, permitiendo verificar el cumplimiento de reglas definidas."
+  },
+  {
+    "id": "sec-15",
+    "category": "security",
+    "question": "¿Bajo el modelo de responsabilidad compartida, quién es siempre responsable de la seguridad 'de' la nube (infraestructura física, hardware, virtualización)?",
+    "options": [
+      "El cliente",
+      "AWS",
+      "Un tercero contratado por el cliente",
+      "Depende del tipo de instancia elegida"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS siempre es responsable de la seguridad 'de' la nube: hardware, software, redes e instalaciones que ejecutan los servicios de AWS."
+  },
+  {
+    "id": "sec-16",
+    "category": "security",
+    "question": "¿Qué es la autenticación multifactor (MFA) en AWS?",
+    "options": [
+      "Un método que requiere solo usuario y contraseña",
+      "Una capa de seguridad adicional que requiere un segundo factor (por ejemplo un código temporal) además de la contraseña",
+      "Un servicio de facturación",
+      "Un tipo de instancia EC2"
+    ],
+    "correctIndex": 1,
+    "explanation": "MFA añade una capa extra de protección exigiendo, además de usuario y contraseña, un código generado por un dispositivo o app autenticadora."
+  },
+  {
+    "id": "tech-01",
+    "category": "technology",
+    "question": "¿Cuál de los siguientes es un servicio de cómputo de AWS que permite ejecutar código sin aprovisionar ni administrar servidores?",
+    "options": [
+      "Amazon EC2",
+      "AWS Lambda",
+      "Amazon EBS",
+      "AWS Direct Connect"
+    ],
+    "correctIndex": 1,
+    "explanation": "AWS Lambda ejecuta funciones en respuesta a eventos, escalando automáticamente, sin necesidad de gestionar servidores."
+  },
+  {
+    "id": "tech-02",
+    "category": "technology",
+    "question": "¿Qué clase de almacenamiento de Amazon S3 es más adecuada para datos a los que se accede con poca frecuencia pero que requieren acceso rápido cuando se necesitan?",
+    "options": [
+      "S3 Standard",
+      "S3 Standard-Infrequent Access (S3 Standard-IA)",
+      "S3 Glacier Deep Archive",
+      "S3 Intelligent-Tiering únicamente para datos calientes"
+    ],
+    "correctIndex": 1,
+    "explanation": "S3 Standard-IA está diseñado para datos de acceso infrecuente pero que necesitan recuperación rápida, con un costo de almacenamiento menor que S3 Standard."
+  },
+  {
+    "id": "tech-03",
+    "category": "technology",
+    "question": "¿Cuál de los siguientes modelos de precios de EC2 ofrece el mayor descuento a cambio de que AWS pueda interrumpir la instancia con poco aviso?",
+    "options": [
+      "On-Demand",
+      "Reserved Instances",
+      "Spot Instances",
+      "Savings Plans"
+    ],
+    "correctIndex": 2,
+    "explanation": "Las Spot Instances permiten usar capacidad no utilizada de EC2 con descuentos de hasta el 90% respecto a On-Demand, pero AWS puede recuperar esa capacidad con poco aviso."
+  },
+  {
+    "id": "tech-04",
+    "category": "technology",
+    "question": "¿Qué servicio de AWS distribuye contenido (como videos o sitios web) a los usuarios finales con baja latencia mediante una red global de ubicaciones edge?",
+    "options": [
+      "Amazon CloudFront",
+      "AWS Direct Connect",
+      "Amazon Route 53",
+      "AWS Global Accelerator"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon CloudFront es la red de entrega de contenido (CDN) de AWS, que cachea contenido en ubicaciones edge cercanas a los usuarios finales."
+  },
+  {
+    "id": "tech-05",
+    "category": "technology",
+    "question": "¿Qué servicio de AWS es un sistema de nombres de dominio (DNS) altamente disponible y escalable?",
+    "options": [
+      "Amazon Route 53",
+      "AWS Direct Connect",
+      "Amazon VPC",
+      "AWS Transit Gateway"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Route 53 es el servicio DNS administrado de AWS, que también ofrece registro de dominios y verificación de estado (health checks)."
+  },
+  {
+    "id": "tech-06",
+    "category": "technology",
+    "question": "¿Cuál es la diferencia principal entre Amazon EBS y Amazon S3?",
+    "options": [
+      "EBS es almacenamiento de bloques que se adjunta a una instancia EC2; S3 es almacenamiento de objetos accesible por API/HTTP",
+      "S3 solo puede usarse dentro de una VPC privada",
+      "EBS es ilimitado en capacidad mientras que S3 tiene un límite estricto de 5 GB",
+      "No existe diferencia, son el mismo servicio con nombres distintos"
+    ],
+    "correctIndex": 0,
+    "explanation": "EBS provee volúmenes de almacenamiento en bloque para instancias EC2 (como un disco duro virtual), mientras que S3 es almacenamiento de objetos accedido vía API, independiente de una instancia."
+  },
+  {
+    "id": "tech-07",
+    "category": "technology",
+    "question": "¿Qué servicio de base de datos de AWS es un servicio de base de datos relacional totalmente administrado compatible con motores como MySQL, PostgreSQL y otros?",
+    "options": [
+      "Amazon DynamoDB",
+      "Amazon RDS",
+      "Amazon Redshift",
+      "Amazon ElastiCache"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amazon RDS es un servicio administrado de bases de datos relacionales que soporta motores como MySQL, PostgreSQL, MariaDB, Oracle, SQL Server y Aurora."
+  },
+  {
+    "id": "tech-08",
+    "category": "technology",
+    "question": "¿Qué tipo de base de datos es Amazon DynamoDB?",
+    "options": [
+      "Base de datos relacional SQL",
+      "Base de datos de clave-valor y documentos NoSQL totalmente administrada",
+      "Data warehouse orientado a columnas",
+      "Sistema de archivos distribuido"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amazon DynamoDB es un servicio de base de datos NoSQL de clave-valor y documentos, totalmente administrado, con rendimiento a escala de milisegundos de un solo dígito."
+  },
+  {
+    "id": "tech-09",
+    "category": "technology",
+    "question": "¿Cuál es la función principal de Amazon VPC?",
+    "options": [
+      "Proveer un data warehouse administrado",
+      "Permitir aprovisionar una red virtual lógicamente aislada dentro de la nube de AWS",
+      "Distribuir contenido estático a través de una CDN",
+      "Enviar notificaciones push a dispositivos móviles"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amazon VPC permite crear una red virtual privada y aislada dentro de AWS, donde puedes lanzar recursos y controlar aspectos como subredes, tablas de rutas y gateways."
+  },
+  {
+    "id": "tech-10",
+    "category": "technology",
+    "question": "¿Qué servicio distribuye automáticamente el tráfico entrante de una aplicación entre múltiples instancias EC2 en una o más zonas de disponibilidad?",
+    "options": [
+      "Elastic Load Balancing (ELB)",
+      "Amazon SQS",
+      "AWS Step Functions",
+      "Amazon SNS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Elastic Load Balancing distribuye el tráfico entrante entre múltiples destinos (instancias EC2, contenedores, IPs) en una o varias AZ para mejorar disponibilidad y tolerancia a fallos."
+  },
+  {
+    "id": "tech-11",
+    "category": "technology",
+    "question": "¿Qué servicio de AWS permite ejecutar contenedores Docker sin tener que aprovisionar ni administrar servidores o clústeres?",
+    "options": [
+      "AWS Fargate",
+      "Amazon EC2 exclusivamente",
+      "AWS Direct Connect",
+      "Amazon EBS"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Fargate es un motor de cómputo serverless para contenedores que funciona con Amazon ECS y EKS, eliminando la necesidad de administrar instancias EC2 subyacentes."
+  },
+  {
+    "id": "tech-12",
+    "category": "technology",
+    "question": "¿Cuál es el propósito de Amazon Simple Queue Service (SQS)?",
+    "options": [
+      "Enviar correos electrónicos masivos",
+      "Desacoplar y escalar microservicios, sistemas distribuidos y aplicaciones serverless mediante colas de mensajes",
+      "Almacenar archivos estáticos de gran tamaño",
+      "Ejecutar consultas SQL sobre un data lake"
+    ],
+    "correctIndex": 1,
+    "explanation": "Amazon SQS es un servicio de colas de mensajes totalmente administrado que permite desacoplar componentes de una aplicación distribuida."
+  },
+  {
+    "id": "tech-13",
+    "category": "technology",
+    "question": "¿Qué servicio de AWS se utiliza para establecer una conexión de red dedicada y privada entre un centro de datos on-premises y AWS?",
+    "options": [
+      "AWS Direct Connect",
+      "Amazon CloudFront",
+      "AWS Snowball",
+      "Amazon API Gateway"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Direct Connect establece una conexión de red dedicada entre las instalaciones del cliente y AWS, ofreciendo mayor ancho de banda consistente y menor latencia que una conexión por internet."
+  },
+  {
+    "id": "tech-14",
+    "category": "technology",
+    "question": "¿Qué servicio administrado de AWS se utiliza para el análisis de grandes volúmenes de datos mediante un data warehouse escalable?",
+    "options": [
+      "Amazon Redshift",
+      "Amazon RDS",
+      "Amazon DynamoDB",
+      "AWS Snowmobile"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Redshift es un servicio de data warehouse totalmente administrado, optimizado para consultas analíticas sobre grandes volúmenes de datos."
+  },
+  {
+    "id": "tech-15",
+    "category": "technology",
+    "question": "¿Qué es Amazon CloudWatch?",
+    "options": [
+      "Un servicio de monitoreo y observabilidad que recopila métricas, logs y permite crear alarmas sobre recursos de AWS",
+      "Un firewall de aplicaciones web",
+      "Un servicio de almacenamiento de objetos",
+      "Un servicio de gestión de identidades"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon CloudWatch recopila y rastrea métricas, recopila y monitorea archivos de registro, y permite establecer alarmas para recursos y aplicaciones de AWS."
+  },
+  {
+    "id": "tech-16",
+    "category": "technology",
+    "question": "¿Qué servicio de AWS permite desplegar infraestructura como código usando plantillas en formato JSON o YAML?",
+    "options": [
+      "AWS CloudFormation",
+      "AWS CodeDeploy",
+      "AWS OpsWorks",
+      "Amazon Inspector"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS CloudFormation permite modelar y aprovisionar recursos de AWS de forma automatizada y repetible mediante plantillas declarativas."
+  },
+  {
+    "id": "tech-17",
+    "category": "technology",
+    "question": "¿Cuál de los siguientes servicios ayuda a migrar grandes volúmenes de datos físicamente hacia AWS cuando la transferencia por red no es práctica?",
+    "options": [
+      "AWS Snowball",
+      "Amazon Kinesis",
+      "AWS Migration Hub",
+      "Amazon Athena"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Snowball es un dispositivo físico usado para transferir grandes cantidades de datos hacia o desde AWS cuando el ancho de banda de red es limitado o costoso."
+  },
+  {
+    "id": "tech-18",
+    "category": "technology",
+    "question": "¿Qué servicio permite ejecutar consultas SQL directamente sobre datos almacenados en Amazon S3 sin necesidad de cargar los datos en una base de datos?",
+    "options": [
+      "Amazon Athena",
+      "Amazon RDS",
+      "AWS Glue únicamente",
+      "Amazon Neptune"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Athena es un servicio de consultas interactivas sin servidor que permite analizar datos en Amazon S3 usando SQL estándar."
+  },
+  {
+    "id": "bill-01",
+    "category": "billing",
+    "question": "¿Cuál de los siguientes planes de soporte de AWS incluye acceso 24/7 a Ingenieros de Soporte Cloud por chat, teléfono y correo, con tiempos de respuesta más rápidos?",
+    "options": [
+      "Basic",
+      "Developer",
+      "Business",
+      "Ninguno de los anteriores incluye ese nivel"
+    ],
+    "correctIndex": 2,
+    "explanation": "El plan Business (y superiores como Enterprise) incluye acceso 24/7 a soporte técnico por chat, teléfono y correo, con tiempos de respuesta garantizados según la severidad."
+  },
+  {
+    "id": "bill-02",
+    "category": "billing",
+    "question": "¿Qué herramienta de AWS permite establecer límites de gasto personalizados y recibir alertas cuando el costo o uso real (o previsto) supera ese umbral?",
+    "options": [
+      "AWS Budgets",
+      "AWS Cost Explorer",
+      "AWS Trusted Advisor",
+      "AWS Pricing Calculator"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Budgets permite configurar presupuestos personalizados de costo o uso y recibir alertas cuando se superan (o se prevé superar) los umbrales definidos."
+  },
+  {
+    "id": "bill-03",
+    "category": "billing",
+    "question": "¿Qué servicio permite visualizar, entender y analizar los patrones de gasto de AWS a lo largo del tiempo mediante gráficos y reportes?",
+    "options": [
+      "AWS Cost Explorer",
+      "AWS Organizations",
+      "Amazon QuickSight exclusivamente",
+      "AWS Service Catalog"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Cost Explorer ofrece una interfaz visual para analizar costos y uso históricos y previstos, con capacidad de filtrar y agrupar por servicio, cuenta, etiqueta, etc."
+  },
+  {
+    "id": "bill-04",
+    "category": "billing",
+    "question": "¿Qué beneficio ofrece la facturación consolidada (Consolidated Billing) de AWS Organizations?",
+    "options": [
+      "Cada cuenta miembro recibe una factura separada sin descuentos combinados",
+      "Combina el uso de todas las cuentas de la organización en una sola factura y puede ayudar a alcanzar descuentos por volumen de forma conjunta",
+      "Elimina la necesidad de pagar por los servicios utilizados",
+      "Solo está disponible para cuentas individuales, no para organizaciones"
+    ],
+    "correctIndex": 1,
+    "explanation": "La facturación consolidada permite recibir una única factura para múltiples cuentas y combinar el uso para alcanzar más fácilmente niveles de descuento por volumen (por ejemplo, en S3)."
+  },
+  {
+    "id": "bill-05",
+    "category": "billing",
+    "question": "¿Cuál de los siguientes NO forma parte del Nivel Gratuito (Free Tier) de AWS?",
+    "options": [
+      "Ofertas 'always free' (siempre gratis) disponibles para todos los clientes",
+      "Ofertas de 12 meses gratis tras la creación de la cuenta",
+      "Ofertas de prueba de corto plazo tras activar un servicio específico",
+      "Acceso gratuito e ilimitado a todos los servicios de AWS para siempre"
+    ],
+    "correctIndex": 3,
+    "explanation": "El Free Tier de AWS incluye ofertas 'siempre gratis', ofertas de 12 meses y pruebas de corto plazo, pero no ofrece acceso gratuito ilimitado a todos los servicios."
+  },
+  {
+    "id": "bill-06",
+    "category": "billing",
+    "question": "Una empresa desea recibir orientación personalizada, revisiones de arquitectura y tener asignado un Technical Account Manager (TAM). ¿Qué plan de soporte de AWS necesita?",
+    "options": [
+      "Basic",
+      "Developer",
+      "Business",
+      "Enterprise (On-Ramp o Enterprise)"
+    ],
+    "correctIndex": 3,
+    "explanation": "El Technical Account Manager (TAM) dedicado es un beneficio distintivo de los planes Enterprise On-Ramp y Enterprise, orientado a orientación proactiva y estratégica."
+  },
+  {
+    "id": "bill-07",
+    "category": "billing",
+    "question": "¿Qué es AWS Trusted Advisor?",
+    "options": [
+      "Un servicio que ofrece recomendaciones en tiempo real sobre optimización de costos, rendimiento, seguridad, tolerancia a fallos y límites de servicio",
+      "Un asesor legal para contratos de AWS",
+      "Una herramienta exclusiva para calcular el TCO frente a on-premises",
+      "Un servicio de soporte telefónico humano únicamente"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Trusted Advisor analiza la cuenta y ofrece recomendaciones en varias categorías: optimización de costos, rendimiento, seguridad, tolerancia a fallos y límites de servicio."
+  },
+  {
+    "id": "bill-08",
+    "category": "billing",
+    "question": "¿Qué modelo de precios de EC2 ofrece un descuento significativo a cambio de comprometerse a un uso constante durante 1 o 3 años, sin importar el tipo de instancia usada (dentro de una familia)?",
+    "options": [
+      "On-Demand",
+      "Spot Instances",
+      "Savings Plans",
+      "Ninguna opción ofrece descuentos por compromiso"
+    ],
+    "correctIndex": 2,
+    "explanation": "Los Savings Plans ofrecen precios reducidos a cambio de un compromiso de gasto (en USD/hora) durante 1 o 3 años, con flexibilidad entre familias de instancias y regiones (Compute Savings Plans)."
+  },
+  {
+    "id": "bill-09",
+    "category": "billing",
+    "question": "¿Cuál de las siguientes herramientas ayuda a estimar el costo mensual de una arquitectura antes de implementarla en AWS?",
+    "options": [
+      "AWS Pricing Calculator",
+      "AWS Cost and Usage Report",
+      "AWS Budgets",
+      "Amazon CloudWatch"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Pricing Calculator permite crear estimaciones de costo para arquitecturas y casos de uso de AWS antes de desplegarlos."
+  },
+  {
+    "id": "bill-10",
+    "category": "billing",
+    "question": "¿Qué tipo de costo generalmente NO se cobra al transferir datos hacia (inbound) AWS desde internet?",
+    "options": [
+      "La transferencia de datos entrante (inbound/ingress) generalmente es gratuita",
+      "Se cobra siempre por GB entrante sin excepciones",
+      "Solo se cobra si el destino es Amazon S3",
+      "Se cobra el doble que la transferencia saliente"
+    ],
+    "correctIndex": 0,
+    "explanation": "En general, AWS no cobra por la transferencia de datos entrante desde internet; los cargos suelen aplicar a la transferencia de datos saliente (egress) hacia internet."
+  },
+  {
+    "id": "bill-11",
+    "category": "billing",
+    "question": "¿Qué plan de soporte de AWS es el único que NO incluye acceso a AWS Trusted Advisor con el conjunto completo de verificaciones?",
+    "options": [
+      "Basic",
+      "Business",
+      "Enterprise On-Ramp",
+      "Enterprise"
+    ],
+    "correctIndex": 0,
+    "explanation": "El plan Basic solo incluye un subconjunto limitado de verificaciones de Trusted Advisor (principalmente de seguridad); el acceso completo a todas las verificaciones requiere Business o superior."
+  },
+  {
+    "id": "bill-12",
+    "category": "billing",
+    "question": "¿Cuál es el propósito principal de comparar el Costo Total de Propiedad (TCO) entre on-premises y AWS?",
+    "options": [
+      "Determinar exclusivamente el precio de una instancia EC2",
+      "Evaluar y comparar los costos totales (hardware, personal, instalaciones, etc.) de ejecutar una carga de trabajo on-premises frente a hacerlo en AWS",
+      "Calcular impuestos aplicables a la factura de AWS",
+      "Definir el número de zonas de disponibilidad necesarias"
+    ],
+    "correctIndex": 1,
+    "explanation": "El análisis de TCO compara todos los costos asociados (infraestructura, personal, instalaciones, mantenimiento) de operar on-premises frente a usar AWS, ayudando a justificar la migración."
+  },
+  {
+    "id": "cc-16",
+    "category": "cloud-concepts",
+    "question": "Una startup va a lanzar un producto nuevo y no sabe cuánta demanda tendrá en los primeros meses. Quiere evitar comprar servidores físicos por adelantado. ¿Qué ventaja de la nube resuelve mejor este problema?",
+    "options": [
+      "Cambiar gastos de capital (CapEx) por gastos variables (OpEx), pagando solo por lo que se usa",
+      "La necesidad de firmar contratos de hardware a largo plazo",
+      "La obligación de sobre-aprovisionar servidores 'por si acaso'",
+      "La reducción del catálogo de servicios disponibles"
+    ],
+    "correctIndex": 0,
+    "explanation": "Al no tener que invertir en infraestructura física por adelantado, la startup paga solo por los recursos que realmente consume y puede ajustar la capacidad según la demanda real."
+  },
+  {
+    "id": "cc-17",
+    "category": "cloud-concepts",
+    "question": "Una empresa necesita que su aplicación siga disponible aunque un centro de datos completo de AWS falle por un corte eléctrico. ¿Qué estrategia de arquitectura debería seguir?",
+    "options": [
+      "Desplegar todos los recursos en una única Zona de Disponibilidad para simplificar la operación",
+      "Desplegar la aplicación en múltiples Zonas de Disponibilidad dentro de una región",
+      "Usar un único servidor con el hardware más potente posible",
+      "Depender de un solo punto de presencia de CloudFront"
+    ],
+    "correctIndex": 1,
+    "explanation": "Distribuir la carga entre varias AZ (cada una con energía e infraestructura independiente) protege a la aplicación de la falla de un único centro de datos."
+  },
+  {
+    "id": "cc-18",
+    "category": "cloud-concepts",
+    "question": "Una empresa quiere migrar rápidamente una aplicación on-premises a AWS 'tal cual', sin modificar su código, para cumplir con una fecha límite de cierre de su centro de datos. ¿Qué estrategia de migración (de las '6 R') es esta?",
+    "options": [
+      "Rehost (lift-and-shift)",
+      "Refactor",
+      "Repurchase",
+      "Retire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rehost, o 'lift-and-shift', consiste en mover la aplicación a la nube sin cambios significativos en su arquitectura, siendo la ruta más rápida cuando hay presión de tiempo."
+  },
+  {
+    "id": "cc-19",
+    "category": "cloud-concepts",
+    "question": "Una empresa migra su base de datos on-premises a Amazon RDS para dejar de administrar parches y backups del motor de base de datos, pero sin rediseñar la aplicación. ¿Qué estrategia de migración representa esto?",
+    "options": [
+      "Retain",
+      "Replatform",
+      "Rehost",
+      "Repurchase"
+    ],
+    "correctIndex": 1,
+    "explanation": "Replatform ('lift-tinker-and-shift') implica hacer optimizaciones puntuales, como mover a un servicio administrado (RDS), sin cambiar la arquitectura central de la aplicación."
+  },
+  {
+    "id": "cc-20",
+    "category": "cloud-concepts",
+    "question": "Una empresa decide que un sistema legado con regulaciones específicas permanecerá on-premises por ahora, mientras migra el resto de sus aplicaciones a AWS. ¿Qué estrategia de las '6 R' aplica a ese sistema?",
+    "options": [
+      "Retain",
+      "Rehost",
+      "Relocate",
+      "Repurchase"
+    ],
+    "correctIndex": 0,
+    "explanation": "Retain significa mantener una aplicación en su ubicación actual por ahora (por ejemplo, por restricciones regulatorias), revisitando la decisión más adelante."
+  },
+  {
+    "id": "cc-21",
+    "category": "cloud-concepts",
+    "question": "Antes de migrar, una empresa identifica varias aplicaciones internas que ya no utiliza ningún equipo. ¿Qué estrategia de migración debería aplicar a esas aplicaciones?",
+    "options": [
+      "Retire",
+      "Repurchase",
+      "Replatform",
+      "Rehost"
+    ],
+    "correctIndex": 0,
+    "explanation": "Retire consiste en apagar o eliminar aplicaciones que ya no aportan valor, reduciendo la superficie a migrar y el costo operativo."
+  },
+  {
+    "id": "cc-22",
+    "category": "cloud-concepts",
+    "question": "Un equipo de operaciones quiere mejorar continuamente sus procedimientos, automatizar cambios pequeños y frecuentes, y aprender de eventos operativos. ¿Con qué pilar del Well-Architected Framework se relaciona esto principalmente?",
+    "options": [
+      "Excelencia operacional",
+      "Optimización de costos",
+      "Eficiencia de rendimiento",
+      "Sostenibilidad"
+    ],
+    "correctIndex": 0,
+    "explanation": "El pilar de Excelencia Operacional se centra en ejecutar y monitorear sistemas para entregar valor de negocio y en mejorar continuamente los procesos y procedimientos."
+  },
+  {
+    "id": "cc-23",
+    "category": "cloud-concepts",
+    "question": "Una empresa nota que varias instancias EC2 están sobredimensionadas y con baja utilización de CPU la mayor parte del tiempo. Ajustar su tamaño (rightsizing) beneficia principalmente a qué pilar del Well-Architected Framework, además de a los costos?",
+    "options": [
+      "Sostenibilidad, al reducir el consumo de recursos innecesarios",
+      "Seguridad, porque cambia las políticas de IAM",
+      "Fiabilidad, porque agrega más zonas de disponibilidad",
+      "Ninguno; el rightsizing no afecta otros pilares"
+    ],
+    "correctIndex": 0,
+    "explanation": "Además de reducir costos, usar solo los recursos necesarios (rightsizing) disminuye el consumo energético y el impacto ambiental de la carga de trabajo, alineado con el pilar de Sostenibilidad."
+  },
+  {
+    "id": "cc-24",
+    "category": "cloud-concepts",
+    "question": "Una aplicación tiene picos de tráfico impredecibles durante campañas de marketing. La empresa quiere que la infraestructura se ajuste automáticamente sin intervención manual. ¿Qué característica de la nube describe esto?",
+    "options": [
+      "Elasticidad",
+      "Facturación consolidada",
+      "Responsabilidad compartida",
+      "Cumplimiento normativo"
+    ],
+    "correctIndex": 0,
+    "explanation": "La elasticidad permite que los recursos aumenten o disminuyan automáticamente según la demanda real, sin necesidad de planificar capacidad manualmente."
+  },
+  {
+    "id": "cc-25",
+    "category": "cloud-concepts",
+    "question": "Una empresa con sede en Chile quiere lanzar su aplicación también para usuarios en Europa y Asia con baja latencia, sin construir centros de datos propios en esos continentes. ¿Qué le permite lograr esto en cuestión de minutos?",
+    "options": [
+      "La infraestructura global de AWS, desplegando en Regiones adicionales",
+      "Comprar más ancho de banda en su proveedor de internet local",
+      "Aumentar el tamaño de una única instancia EC2",
+      "Migrar a un plan de soporte Enterprise"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gracias a la infraestructura global de AWS, una empresa puede desplegar su aplicación en Regiones cercanas a nuevos usuarios en minutos, sin invertir en infraestructura física propia."
+  },
+  {
+    "id": "sec-17",
+    "category": "security",
+    "question": "Un desarrollador sube accidentalmente sus credenciales de acceso (access key) de IAM a un repositorio público de GitHub. ¿Cuál es la acción MÁS urgente e importante a tomar?",
+    "options": [
+      "Esperar a que expire por sí sola",
+      "Desactivar o eliminar inmediatamente esa clave de acceso y generar una nueva",
+      "Cambiar el nombre del repositorio",
+      "Notificar al equipo de marketing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Una credencial expuesta debe rotarse o eliminarse de inmediato para evitar accesos no autorizados; también conviene revisar CloudTrail para detectar uso indebido."
+  },
+  {
+    "id": "sec-18",
+    "category": "security",
+    "question": "Una empresa necesita otorgar a un contratista externo acceso temporal a ciertos recursos de AWS por solo dos semanas, sin crear un usuario de IAM permanente. ¿Qué enfoque es el más adecuado?",
+    "options": [
+      "Compartir las credenciales del usuario raíz",
+      "Crear un usuario de IAM con contraseña permanente y no eliminarlo nunca",
+      "Usar un rol de IAM que emita credenciales temporales a través de AWS STS",
+      "Enviar la contraseña de la consola por correo electrónico sin cifrar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Los roles de IAM permiten conceder acceso temporal mediante credenciales de corta duración emitidas por AWS Security Token Service (STS), ideales para accesos puntuales de terceros."
+  },
+  {
+    "id": "sec-19",
+    "category": "security",
+    "question": "Una empresa necesita que todo el tráfico entre los navegadores de sus clientes y su aplicación web esté cifrado. ¿Qué combinación de servicios/practicas de AWS ayuda a lograrlo?",
+    "options": [
+      "Un certificado SSL/TLS emitido por AWS Certificate Manager (ACM) asociado a un Load Balancer que use HTTPS",
+      "Configurar únicamente un Security Group más restrictivo",
+      "Aumentar el tamaño de las instancias EC2",
+      "Habilitar versioning en el bucket de S3"
+    ],
+    "correctIndex": 0,
+    "explanation": "ACM permite emitir y administrar certificados TLS gratuitos que se asocian a un Load Balancer (o CloudFront) para cifrar el tráfico en tránsito mediante HTTPS."
+  },
+  {
+    "id": "sec-20",
+    "category": "security",
+    "question": "El equipo de seguridad quiere una detección automática y basada en machine learning de actividad potencialmente maliciosa (por ejemplo, comunicación con IPs conocidas por minería de criptomonedas) en su cuenta de AWS. ¿Qué servicio deberían habilitar?",
+    "options": [
+      "Amazon GuardDuty",
+      "AWS Budgets",
+      "Amazon Route 53",
+      "AWS Direct Connect"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon GuardDuty analiza continuamente fuentes como CloudTrail, VPC Flow Logs y DNS con machine learning para identificar comportamiento anómalo o malicioso."
+  },
+  {
+    "id": "sec-21",
+    "category": "security",
+    "question": "El equipo de cumplimiento de una empresa necesita evidencia formal de que AWS cumple con el estándar SOC 2 para presentarla a un auditor externo. ¿Dónde debería obtener ese informe?",
+    "options": [
+      "AWS Artifact",
+      "Amazon Macie",
+      "AWS Trusted Advisor",
+      "AWS Config"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Artifact es el portal de autoservicio donde se descargan los informes de cumplimiento de AWS (SOC, PCI, ISO, entre otros)."
+  },
+  {
+    "id": "sec-22",
+    "category": "security",
+    "question": "Una empresa de salud en Estados Unidos necesita procesar información de pacientes (ePHI) en AWS y debe cumplir con HIPAA. ¿Qué debe hacer primero respecto a AWS?",
+    "options": [
+      "Aceptar el Business Associate Addendum (BAA) disponible a través de AWS Artifact",
+      "Nada; HIPAA no aplica a proveedores de nube",
+      "Esperar a que AWS los contacte automáticamente",
+      "Solicitar acceso al usuario raíz de AWS"
+    ],
+    "correctIndex": 0,
+    "explanation": "Para procesar ePHI en AWS de forma conforme con HIPAA, la empresa debe aceptar el BAA de AWS, disponible mediante AWS Artifact, antes de usar servicios elegibles para HIPAA."
+  },
+  {
+    "id": "sec-23",
+    "category": "security",
+    "question": "Una empresa quiere exigir que cualquier acción destructiva (como eliminar una instancia EC2) en la consola solo se pueda realizar si el usuario se autenticó con MFA. ¿Cómo se implementa esto?",
+    "options": [
+      "No es posible condicionar permisos de IAM al uso de MFA",
+      "Mediante una política de IAM con una condición que exija 'aws:MultiFactorAuthPresent'",
+      "Cambiando la contraseña del usuario raíz cada semana",
+      "Deshabilitando por completo el acceso a la consola"
+    ],
+    "correctIndex": 1,
+    "explanation": "Las políticas de IAM admiten condiciones como 'aws:MultiFactorAuthPresent' para exigir que una sesión autenticada con MFA sea requisito para ejecutar ciertas acciones."
+  },
+  {
+    "id": "sec-24",
+    "category": "security",
+    "question": "Una empresa quiere cifrar los datos en reposo almacenados en sus volúmenes EBS y buckets S3, controlando y auditando el uso de las claves de cifrado. ¿Qué servicio deberían usar?",
+    "options": [
+      "AWS Key Management Service (KMS)",
+      "Amazon Cognito",
+      "AWS Direct Connect",
+      "Amazon Route 53"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS KMS permite crear y controlar claves de cifrado usadas para proteger datos en reposo en servicios como EBS, S3, RDS, entre otros, con registro de auditoría vía CloudTrail."
+  },
+  {
+    "id": "sec-25",
+    "category": "security",
+    "question": "El equipo de seguridad de una empresa sospecha que alguien intentó iniciar sesión en la consola de AWS varias veces sin éxito. ¿Dónde debería revisar esa actividad?",
+    "options": [
+      "AWS CloudTrail",
+      "Amazon Redshift",
+      "AWS Storage Gateway",
+      "Amazon EFS"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS CloudTrail registra los eventos de la cuenta, incluidos los intentos de inicio de sesión, permitiendo auditar quién intentó acceder y cuándo."
+  },
+  {
+    "id": "sec-26",
+    "category": "security",
+    "question": "Bajo el Modelo de Responsabilidad Compartida, ¿quién es responsable de configurar correctamente los Security Groups de una instancia EC2?",
+    "options": [
+      "AWS, como parte de la seguridad 'de' la nube",
+      "El cliente, como parte de la seguridad 'en' la nube",
+      "Un tercero certificado por AWS obligatoriamente",
+      "Nadie, se configuran automáticamente de forma segura"
+    ],
+    "correctIndex": 1,
+    "explanation": "La configuración de Security Groups, como control de acceso a nivel de instancia, es responsabilidad del cliente ('seguridad en la nube')."
+  },
+  {
+    "id": "sec-27",
+    "category": "security",
+    "question": "Una empresa quiere evitar que, por error humano, un bucket de S3 con datos sensibles quede accesible públicamente desde internet. ¿Qué medida ayuda directamente a prevenir esto?",
+    "options": [
+      "Habilitar 'S3 Block Public Access' en el bucket o la cuenta",
+      "Aumentar el tamaño del bucket",
+      "Deshabilitar el versionado del bucket",
+      "Migrar el bucket a otra región"
+    ],
+    "correctIndex": 0,
+    "explanation": "La función 'Block Public Access' de S3 impide que un bucket o sus objetos se vuelvan públicos por configuración accidental, incluso si alguien intenta aplicar una política que lo permita."
+  },
+  {
+    "id": "sec-28",
+    "category": "security",
+    "question": "Una función de AWS Lambda necesita leer y escribir en una tabla de Amazon DynamoDB. ¿Cuál es la forma más segura de otorgar ese acceso?",
+    "options": [
+      "Guardar el access key del usuario raíz como variable de entorno en la función",
+      "Asignar a la función Lambda un rol de ejecución de IAM con una política que permita las acciones necesarias sobre esa tabla",
+      "Hacer la tabla de DynamoDB pública",
+      "Deshabilitar IAM para esa función"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lambda usa un rol de ejecución de IAM para obtener credenciales temporales con los permisos mínimos necesarios, evitando almacenar credenciales de larga duración en el código."
+  },
+  {
+    "id": "tech-19",
+    "category": "technology",
+    "question": "Una aplicación necesita un sistema de archivos compartido al que puedan acceder simultáneamente múltiples instancias EC2 Linux en distintas zonas de disponibilidad. ¿Qué servicio es el más adecuado?",
+    "options": [
+      "Amazon EFS",
+      "Amazon EBS",
+      "Amazon S3 Glacier",
+      "AWS Snowball"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon EFS (Elastic File System) provee un sistema de archivos NFS totalmente administrado que puede ser montado simultáneamente por múltiples instancias EC2, a diferencia de EBS, que se adjunta a una sola instancia a la vez."
+  },
+  {
+    "id": "tech-20",
+    "category": "technology",
+    "question": "Una empresa tiene un proceso de procesamiento de datos por lotes (batch) que es tolerante a interrupciones y busca minimizar el costo de cómputo. ¿Qué modelo de precios de EC2 es más apropiado?",
+    "options": [
+      "Spot Instances",
+      "On-Demand Instances",
+      "Reserved Instances de 3 años",
+      "Dedicated Hosts"
+    ],
+    "correctIndex": 0,
+    "explanation": "Las Spot Instances ofrecen el mayor descuento y son ideales para cargas tolerantes a interrupciones, como procesamiento batch, análisis de datos o renderizado."
+  },
+  {
+    "id": "tech-21",
+    "category": "technology",
+    "question": "Un equipo quiere ejecutar contenedores orquestados con Kubernetes en AWS, pero no quiere administrar ni operar el plano de control (control plane) de Kubernetes. ¿Qué servicio deberían usar?",
+    "options": [
+      "Amazon EKS (Elastic Kubernetes Service)",
+      "AWS Direct Connect",
+      "Amazon RDS",
+      "AWS Snowmobile"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon EKS administra el plano de control de Kubernetes por el cliente, permitiendo enfocarse en ejecutar y escalar aplicaciones en contenedores."
+  },
+  {
+    "id": "tech-22",
+    "category": "technology",
+    "question": "Una empresa quiere ejecutar automáticamente una función cada vez que se sube un nuevo archivo a un bucket de Amazon S3, sin administrar servidores. ¿Qué combinación de servicios usarían?",
+    "options": [
+      "Amazon S3 con un disparador (trigger) hacia AWS Lambda",
+      "Amazon EC2 con un cron job revisando el bucket cada hora",
+      "AWS Direct Connect con una VPN",
+      "Amazon Redshift con una consulta programada"
+    ],
+    "correctIndex": 0,
+    "explanation": "S3 puede configurarse para invocar automáticamente una función Lambda cuando ocurre un evento (como subir un objeto), habilitando procesamiento serverless orientado a eventos."
+  },
+  {
+    "id": "tech-23",
+    "category": "technology",
+    "question": "Una aplicación web tiene una base de datos relacional que recibe muchas consultas repetidas de solo lectura, generando alta carga. ¿Qué servicio ayuda a reducir esa carga agregando una capa de caché en memoria?",
+    "options": [
+      "Amazon ElastiCache",
+      "AWS Snowball",
+      "Amazon Route 53",
+      "AWS CloudTrail"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon ElastiCache (compatible con Redis o Memcached) provee una capa de caché en memoria que reduce la carga sobre la base de datos y mejora la latencia de lectura."
+  },
+  {
+    "id": "tech-24",
+    "category": "technology",
+    "question": "Una empresa debe conservar copias de seguridad regulatorias durante 7 años, accediendo a ellas rara vez y tolerando varias horas para su recuperación en caso necesario. ¿Qué clase de almacenamiento de S3 minimiza mejor el costo para este caso?",
+    "options": [
+      "S3 Standard",
+      "S3 Glacier Deep Archive",
+      "S3 Standard-IA",
+      "S3 Intelligent-Tiering solo para acceso frecuente"
+    ],
+    "correctIndex": 1,
+    "explanation": "S3 Glacier Deep Archive ofrece el costo de almacenamiento más bajo de S3, pensado para datos de retención regulatoria a largo plazo con recuperación de varias horas."
+  },
+  {
+    "id": "tech-25",
+    "category": "technology",
+    "question": "Un sistema debe notificar simultáneamente a varios suscriptores (un correo electrónico, un SMS y una cola SQS) cada vez que ocurre un evento. ¿Qué servicio de AWS está diseñado para este patrón de publicación/suscripción?",
+    "options": [
+      "Amazon SNS (Simple Notification Service)",
+      "Amazon SQS únicamente",
+      "AWS Step Functions",
+      "Amazon Kinesis Data Streams"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon SNS implementa el patrón publicador/suscriptor (pub/sub), permitiendo enviar un mensaje a múltiples destinos (email, SMS, colas SQS, Lambda, etc.) de forma simultánea."
+  },
+  {
+    "id": "tech-26",
+    "category": "technology",
+    "question": "Una aplicación de red social necesita modelar relaciones complejas entre millones de usuarios (amigos de amigos, recomendaciones). ¿Qué tipo de base de datos de AWS es más adecuada?",
+    "options": [
+      "Amazon Neptune (base de datos de grafos)",
+      "Amazon Redshift (data warehouse)",
+      "Amazon RDS para tablas simples",
+      "AWS Snowball"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Neptune es un servicio de base de datos de grafos totalmente administrado, optimizado para almacenar y consultar relaciones altamente conectadas."
+  },
+  {
+    "id": "tech-27",
+    "category": "technology",
+    "question": "Una empresa recibe grandes volúmenes de datos de sensores IoT en tiempo real y necesita procesarlos y analizarlos a medida que llegan. ¿Qué servicio está diseñado para ingesta y procesamiento de streaming en tiempo real?",
+    "options": [
+      "Amazon Kinesis",
+      "AWS Snowmobile",
+      "Amazon WorkSpaces",
+      "AWS Storage Gateway"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon Kinesis permite recopilar, procesar y analizar datos de streaming en tiempo real, como registros, métricas o datos de dispositivos IoT."
+  },
+  {
+    "id": "tech-28",
+    "category": "technology",
+    "question": "Una empresa quiere que su sitio web conmute automáticamente a una región secundaria de AWS si la región primaria deja de responder a las verificaciones de estado (health checks). ¿Qué característica de Route 53 permite esto?",
+    "options": [
+      "Política de enrutamiento por conmutación por error (failover routing)",
+      "Registro de dominios",
+      "Facturación consolidada",
+      "AWS Direct Connect"
+    ],
+    "correctIndex": 0,
+    "explanation": "La política de enrutamiento 'failover' de Route 53, combinada con health checks, redirige el tráfico automáticamente a un endpoint secundario cuando el primario falla."
+  },
+  {
+    "id": "tech-29",
+    "category": "technology",
+    "question": "Una aplicación detrás de un Application Load Balancer necesita agregar o quitar instancias EC2 automáticamente según el uso promedio de CPU. ¿Qué servicio gestiona esto?",
+    "options": [
+      "Amazon EC2 Auto Scaling con una política de seguimiento de destino (target tracking)",
+      "Amazon S3 Lifecycle Policies",
+      "AWS Direct Connect",
+      "Amazon Route 53"
+    ],
+    "correctIndex": 0,
+    "explanation": "EC2 Auto Scaling con una política de target tracking ajusta automáticamente el número de instancias para mantener una métrica objetivo, como el uso promedio de CPU."
+  },
+  {
+    "id": "tech-30",
+    "category": "technology",
+    "question": "Una base de datos transaccional en EC2 requiere un volumen de almacenamiento con un número de operaciones de entrada/salida por segundo (IOPS) muy alto y consistente. ¿Qué tipo de volumen EBS es el más adecuado?",
+    "options": [
+      "SSD de uso general (gp3)",
+      "SSD de IOPS aprovisionadas (io2)",
+      "HDD optimizado para procesos por lotes (sc1)",
+      "HDD de uso general con throughput bajo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Los volúmenes io2 (SSD de IOPS aprovisionadas) están diseñados para cargas de trabajo con requisitos de IOPS altos y consistentes, como bases de datos transaccionales críticas."
+  },
+  {
+    "id": "tech-31",
+    "category": "technology",
+    "question": "Una empresa quiere exponer una API REST administrada que se integre con funciones Lambda, incluyendo autenticación, limitación de solicitudes (throttling) y control de versiones. ¿Qué servicio deberían usar?",
+    "options": [
+      "Amazon API Gateway",
+      "Amazon CloudFront únicamente",
+      "AWS Direct Connect",
+      "Amazon Route 53"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon API Gateway permite crear, publicar, proteger y monitorear APIs REST o WebSocket a cualquier escala, integrándose fácilmente con Lambda."
+  },
+  {
+    "id": "tech-32",
+    "category": "technology",
+    "question": "Una empresa migra su clúster de Kubernetes existente desde on-premises y quiere seguir usando las mismas herramientas y manifiestos de Kubernetes en AWS. ¿Qué servicio se ajusta mejor a este caso?",
+    "options": [
+      "Amazon EKS",
+      "AWS Lambda",
+      "Amazon Redshift",
+      "AWS Snowcone"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amazon EKS es compatible con Kubernetes estándar, lo que permite reutilizar herramientas, manifiestos y flujos de trabajo existentes al migrar un clúster."
+  },
+  {
+    "id": "bill-13",
+    "category": "billing",
+    "question": "Una organización con varias cuentas de AWS quiere impedir que las cuentas de desarrollo puedan lanzar ciertos tipos de instancias EC2 costosos, sin importar los permisos de IAM que tenga cada usuario. ¿Qué característica de AWS Organizations permite esto?",
+    "options": [
+      "Service Control Policies (SCPs)",
+      "AWS Budgets",
+      "AWS Cost Explorer",
+      "Reserved Instances"
+    ],
+    "correctIndex": 0,
+    "explanation": "Las SCPs de AWS Organizations establecen el límite máximo de permisos disponibles para las cuentas miembro, independientemente de sus políticas de IAM locales."
+  },
+  {
+    "id": "bill-14",
+    "category": "billing",
+    "question": "El equipo de finanzas quiere anticipar cuánto gastará la empresa en AWS el próximo trimestre, basándose en el histórico de uso. ¿Qué herramienta de AWS provee pronósticos (forecast) de costos?",
+    "options": [
+      "AWS Cost Explorer",
+      "Amazon CloudWatch Logs",
+      "AWS Direct Connect",
+      "AWS Snowball"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Cost Explorer incluye una función de pronóstico que proyecta el gasto futuro con base en los patrones históricos de uso y costo."
+  },
+  {
+    "id": "bill-15",
+    "category": "billing",
+    "question": "Una empresa con una carga de trabajo de producción crítica necesita un tiempo de respuesta garantizado menor a 15 minutos cuando un sistema de negocio crítico está caído, además de un Technical Account Manager. ¿Qué plan de soporte de AWS deberían contratar?",
+    "options": [
+      "Basic",
+      "Developer",
+      "Business",
+      "Enterprise"
+    ],
+    "correctIndex": 3,
+    "explanation": "El plan Enterprise ofrece el tiempo de respuesta más rápido (menos de 15 minutos para casos de severidad 'business-critical system down') junto con un TAM dedicado."
+  },
+  {
+    "id": "bill-16",
+    "category": "billing",
+    "question": "Un desarrollador independiente que está probando servicios de AWS por primera vez solo necesita orientación técnica básica por correo electrónico en horario laboral, sin urgencia. ¿Qué plan de soporte es suficiente y más económico para este caso?",
+    "options": [
+      "Basic",
+      "Developer",
+      "Business",
+      "Enterprise"
+    ],
+    "correctIndex": 1,
+    "explanation": "El plan Developer está pensado para quienes están experimentando o probando en AWS, con acceso a soporte técnico por correo durante horario laboral a un costo bajo."
+  },
+  {
+    "id": "bill-17",
+    "category": "billing",
+    "question": "Una empresa quiere recibir una notificación automática apenas su gasto mensual proyectado supere el 80% del presupuesto asignado. ¿Qué servicio deberían configurar?",
+    "options": [
+      "AWS Budgets con una alerta basada en costo previsto",
+      "Amazon CloudFront",
+      "AWS Direct Connect",
+      "Amazon Route 53"
+    ],
+    "correctIndex": 0,
+    "explanation": "AWS Budgets permite definir umbrales de costo o uso (reales o previstos) y recibir alertas automáticas por correo o SNS cuando se alcanzan."
+  },
+  {
+    "id": "bill-18",
+    "category": "billing",
+    "question": "Una empresa con 20 cuentas de AWS en distintos departamentos quiere recibir una única factura consolidada y beneficiarse de descuentos por volumen combinado (por ejemplo, en tarifas de S3). ¿Qué solución de AWS resuelve esto?",
+    "options": [
+      "Facturación consolidada de AWS Organizations",
+      "AWS Trusted Advisor",
+      "Amazon Redshift",
+      "AWS CloudTrail"
+    ],
+    "correctIndex": 0,
+    "explanation": "La facturación consolidada de AWS Organizations combina el uso de todas las cuentas miembro en una sola factura y puede ayudar a alcanzar más rápido los niveles de descuento por volumen."
+  },
+  {
+    "id": "bill-19",
+    "category": "billing",
+    "question": "El equipo de finanzas quiere saber cuánto gasta cada equipo de producto en AWS, diferenciando recursos por proyecto. ¿Qué práctica de AWS les permite desglosar los costos de esta manera?",
+    "options": [
+      "Aplicar etiquetas (tags) de asignación de costos a los recursos y analizarlas en Cost Explorer",
+      "Cambiar la región de todos los recursos",
+      "Contratar un plan de soporte Enterprise",
+      "Deshabilitar AWS Budgets"
+    ],
+    "correctIndex": 0,
+    "explanation": "Etiquetar los recursos con tags de asignación de costos (por ejemplo, 'proyecto' o 'equipo') permite desglosar y analizar el gasto por esa dimensión en Cost Explorer y en los reportes de costos."
+  },
+  {
+    "id": "bill-20",
+    "category": "billing",
+    "question": "Una empresa tiene una carga de cómputo estable y predecible durante todo el año y quiere el mayor ahorro posible sin atarse a un tipo de instancia ni a una región específica. ¿Qué opción de precios de AWS ofrece esa flexibilidad?",
+    "options": [
+      "Compute Savings Plans",
+      "Spot Instances únicamente",
+      "On-Demand sin ningún compromiso",
+      "Dedicated Hosts exclusivamente"
+    ],
+    "correctIndex": 0,
+    "explanation": "Los Compute Savings Plans ofrecen precios reducidos a cambio de un compromiso de gasto por hora, con flexibilidad para cambiar entre familias de instancias, tamaños, sistemas operativos y regiones."
+  }
+]
